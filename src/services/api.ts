@@ -12,7 +12,10 @@ import type {
 } from '@/types';
 
 // Use relative path so Vite proxy handles routing to backend
-const API_BASE = '/api/v1';
+const API_BASE =
+  import.meta.env.VITE_API_URL
+    ? `${import.meta.env.VITE_API_URL}/api/v1`
+    : '/api/v1';
 
 // Default timeout (3 minutes — indexing + workspace generation can be slow)
 const DEFAULT_TIMEOUT = 180_000;
