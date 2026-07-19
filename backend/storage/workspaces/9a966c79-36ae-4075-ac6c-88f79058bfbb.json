@@ -1,0 +1,61 @@
+{
+  "executive_summary": "Sivaprasanth Thangavel is a detail-oriented 3rd-year B.E. Computer Science student actively seeking a Frontend or Full Stack Internship. He possesses strong foundations in Frontend and MERN stack development, with key technical skills including JavaScript, Python, SQL (CRUD), API Integration, and version control using Git/GitHub. His practical experience includes an AI-assisted application from the GENAI Buildathon and an Automated Email Reminder System, demonstrating his ability to deliver real-world projects and write clean, maintainable code. He is continuously upskilling through NxtWave CCBP 4.0 and holds multiple certifications in web development and programming.",
+  "key_concepts": [
+    "Web Development Intern",
+    "Frontend Development",
+    "MERN Stack",
+    "API Integration",
+    "CRUD Operations",
+    "Version Control (Git/GitHub)",
+    "AI-Assisted Application Development",
+    "Automated Systems"
+  ],
+  "important_definitions": [
+    {
+      "term": "MERN stack",
+      "definition": "A JavaScript stack for easier and faster deployment of full-stack web applications. MERN stands for MongoDB, Express.js, React, and Node.js."
+    },
+    {
+      "term": "CRUD",
+      "definition": "An acronym that stands for Create, Read, Update, and Delete. These are the four basic functions of persistent storage."
+    },
+    {
+      "term": "DOM Manipulation",
+      "definition": "The process of changing the structure, style, or content of a web page using JavaScript to interact with the Document Object Model (DOM)."
+    },
+    {
+      "term": "API Integration",
+      "definition": "The process of enabling two or more applications to exchange data and work together through their Application Programming Interfaces."
+    }
+  ],
+  "learning_objectives": [
+    "Understand the core skills and experience expected for a Web Development Intern.",
+    "Identify common technical skills listed in a web development resume.",
+    "Recognize the types of projects that demonstrate practical application of web development skills.",
+    "Learn the importance of certifications and continuous learning in a technical field.",
+    "Analyze the structure and content of a professional resume for a technical role."
+  ],
+  "important_topics": [
+    "Frontend Technologies (HTML, CSS, JavaScript, Responsive UI, DOM Manipulation)",
+    "Programming Languages (Python, Logic Building, Exception Handling)",
+    "Backend & Data Management (SQL, CRUD, API Integration, Basic Authentication)",
+    "Development Tools (Git, GitHub, Postman, VS Code, Cursor IDE)",
+    "Real-world Project Implementation (AI-Assisted Applications, Automated Systems)",
+    "Educational Background and Professional Certifications (Computer Science, MERN Full Stack, GENAI Buildathon)"
+  ],
+  "potential_exam_questions": [
+    "Describe your role and technical contributions to the AI-Assisted Application project from the GENAI Buildathon.",
+    "How do you ensure your code is clean and maintainable, especially in collaborative projects?",
+    "Explain your experience with CRUD operations in SQL and how you've applied them in a project.",
+    "What challenges did you face when implementing the Automated Email Reminder System, and how did you overcome them?",
+    "Discuss your proficiency with the MERN stack and which components you have the most experience with.",
+    "How do you utilize Git and GitHub for version control in your development workflow?"
+  ],
+  "revision_notes": "# SIVAPRASANTH THANGAVEL - Web Development Intern Resume Summary\n\n## Contact Information\n*   **Location:** Tiruppur, Tamil Nadu\n*   **Phone:** 9043341617\n*   **Email:** sivaprasanth989@gmail.com\n*   **LinkedIn:** https://www.linkedin.com/in/sivaprasanth-thangavel\n*   **GitHub:** https://github.com/Sivaprasanth-989\n\n## Professional Summary\n*   3rd-year B.E. Computer Science student, seeking Frontend/Full Stack Internship.\n*   Strong in Frontend & MERN stack development.\n*   **Skills:** JavaScript, Python, SQL (CRUD), API Integration, Git/GitHub, clean code.\n*   **Experience:** Real-world projects, including an AI-assisted app (GENAI Buildathon).\n*   **Active Learning:** NxtWave CCBP 4.0.\n\n## Technical Skills\n*   **Frontend:** HTML, CSS, JavaScript, Responsive UI, DOM Manipulation.\n*   **Programming:** Python, Logic Building, Exception Handling.\n*   **Data / Backend:** SQL, CRUD, API Integration, Basic Authentication.\n*   **Tools:** Git, GitHub, Postman, VS Code, Cursor IDE.\n\n## Selected Projects\n1.  **AI-Assisted Application (GENAI Buildathon):** Implemented backend logic, CRUD, secure authentication, validations.\n2.  **Automated Email Reminder System:** Reads Google Sheets, calculates date differences, triggers emails with conditional checks.\n3.  **GitHub Web Projects:** Maintained practice projects (HTML, CSS, JS, SQL, Python) using GitHub workflow.\n\n## Certifications\n*   NxtWave CCBP 4.0 Academy – MERN Full Stack Development.\n*   OpenAI Academy × NxtWave – GENAI Buildathon Certificate.\n*   JavaScript, Python, SQL, HTML, CSS & Git/GitHub Certifications.\n\n## Education\n*   B.E. Computer Science and Engineering (3rd Year) – K.S. Rangasamy College of Technology.\n*   NxtWave CCBP 4.0 Academy – MERN full stack training (international degree pathway through Woolf University, UK).",
+  "estimated_difficulty": "Easy",
+  "estimated_study_time": "15 minutes",
+  "document_id": "9a966c79-36ae-4075-ac6c-88f79058bfbb",
+  "generated_at": "2026-07-18T07:51:36Z",
+  "total_chunks_processed": 1,
+  "total_words_processed": 310
+}

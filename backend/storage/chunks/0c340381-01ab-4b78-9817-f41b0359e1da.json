@@ -1,0 +1,17 @@
+{
+  "document_id": "0c340381-01ab-4b78-9817-f41b0359e1da",
+  "filename": "Sivaprasanth_Resume.pdf",
+  "total_pages": 2,
+  "processed_at": "2026-07-18T13:41:37.153536+00:00",
+  "chunks": [
+    {
+      "document_id": "0c340381-01ab-4b78-9817-f41b0359e1da",
+      "chunk_id": "0c340381-01ab-4b78-9817-f41b0359e1da_chunk_0",
+      "chunk_index": 0,
+      "page_number": 1,
+      "word_count": 310,
+      "character_count": 2406,
+      "chunk_text": "SIVAPRASANTH THANGAVEL Web Development Intern | Frontend | JavaScript | SQL | Python Tiruppur, Tamil Nadu | 9043341617 | sivaprasanth989@gmail.com | LinkedIn: https://www.linkedin.com/in/sivaprasanth-thangavel | GitHub: https://github.com/Sivaprasanth-989. PROFESSIONAL SUMMARY Detail-oriented and hands-on Web Development enthusiast, currently a 3rd-year B.E. Computer Science student with strong foundations in Frontend and MERN stack development. Skilled in JavaScript, Python, SQL (CRUD), API Integration, and version control using GitHub, with proven experience delivering real-world projects, including an AI-assisted application from the GENAI Buildathon (OpenAI Academy x NxtWave). Adept at writing clean, maintainable code and solving practical problems efficiently. Actively upskilling through NxtWave CCBP 4.0. Seeking a Frontend / Full Stack Internship to contribute to innovative, production-level web applications. TECHNICAL SKILLS Frontend: HTML, CSS, JavaScript, Responsive UI, DOM Manipulation Programming: Python, Logic Building, Exception Handling Data / Backend: SQL, CRUD, API Integration, Basic Authentication Tools: Git, GitHub, Postman, VS Code, Cursor IDE SELECTED PROJECTS AI-Assisted Application | GENAI Buildathon – OpenAI Academy x NxtWave Implemented backend logic, CRUD operations, and secure authentication for a real-world style application. Focused on clean flow, validations, and reliable application behavior across core features. Automated Email Reminder System Built a logic-driven system that reads Google Sheets data, calculates date differences, and triggers reminder emails automatically. Used conditional checks and status updates to keep the workflow accurate and easy to maintain. GitHub Web Projects Maintained multiple practice projects in GitHub using HTML, CSS, JavaScript, SQL, Python, and GitHub workflow. Showcased consistent implementation across repositories. CERTIFICATIONS - NxtWave CCBP 4.0 Academy – MERN Full Stack Development - OpenAI Academy × NxtWave – GENAI Buildathon Certificate - JavaScript Certification - Python Programming Certification - SQL Certification - HTML, CSS & Git/GitHub Certifications EDUCATION B.E. Computer Science and Engineering (3rd Year) – K.S. Rangasamy College of Technology, Tiruchengode NxtWave CCBP 4.0 Academy – MERN full stack training; international degree pathway through Woolf University (UK) upon completion."
+    }
+  ]
+}

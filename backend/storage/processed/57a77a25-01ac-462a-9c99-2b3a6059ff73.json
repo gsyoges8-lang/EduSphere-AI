@@ -1,0 +1,34 @@
+{
+  "document_id": "57a77a25-01ac-462a-9c99-2b3a6059ff73",
+  "filename": "temp_pipeline_test.pdf",
+  "metadata": {
+    "title": "temp_pipeline_test.pdf",
+    "author": "",
+    "creator": "",
+    "producer": "",
+    "subject": "",
+    "keywords": "",
+    "creation_date": "",
+    "total_pages": 2,
+    "estimated_reading_time_minutes": 0.14
+  },
+  "pages": [
+    {
+      "page": 1,
+      "text": "EduSphere AI is an interactive digital study companion. Mitochondria are double-membraned cell organelles resp",
+      "characters": 110,
+      "words": 14,
+      "text_length": 110
+    },
+    {
+      "page": 2,
+      "text": "EduSphere AI is an interactive digital study companion. Mitochondria are double-membraned cell organelles resp",
+      "characters": 110,
+      "words": 14,
+      "text_length": 110
+    }
+  ],
+  "processed_at": "2026-07-16T18:01:28.081871+00:00",
+  "processing_version": "1.0.0",
+  "processing_time": 0.0115
+}

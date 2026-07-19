@@ -1,0 +1,27 @@
+{
+  "document_id": "e844ac28-7181-48aa-a958-ff9c4335a421",
+  "filename": "CNS_Modes_of_Operation_Cheat_Sheet.pdf",
+  "metadata": {
+    "title": "(anonymous)",
+    "author": "(anonymous)",
+    "creator": "(unspecified)",
+    "producer": "ReportLab PDF Library - www.reportlab.com",
+    "subject": "(unspecified)",
+    "keywords": "",
+    "creation_date": "D:20260223160215+00'00'",
+    "total_pages": 1,
+    "estimated_reading_time_minutes": 0.7
+  },
+  "pages": [
+    {
+      "page": 1,
+      "text": "CNS – Modes of Operation (Quick Cheat Sheet)\n1) ECB (Electronic Codebook)\nEncryption: C[i] = E_k(P[i])\nDecryption: P[i] = D_k(C[i])\nPros: Simple, parallel processing.\nCons: Reveals patterns (not secure for repeated data).\n2) CBC (Cipher Block Chaining)\nEncryption: C[0]=E_k(P[0] XOR IV)\nC[i]=E_k(P[i] XOR C[i-1])\nPros: Hides patterns.\nCons: Sequential encryption, error propagation.\n3) CFB (Cipher Feedback)\nUses block cipher output as keystream.\nActs like a stream cipher.\nError affects current and next segment.\n4) OFB (Output Feedback)\nKeystream generated independently of ciphertext.\nEncryption: C[i]=P[i] XOR S[i]\nError affects only corresponding bits.\n5) CTR (Counter Mode)\nS[i]=E_k(nonce || counter+i)\nC[i]=P[i] XOR S[i]\nPros: Parallel, high performance.\nWarning: Never reuse nonce with same key.\n6) GCM (Galois/Counter Mode)\nCTR mode + Authentication tag (AEAD).\nProvides confidentiality + integrity.\nExam Tip:\nFor modern systems use AES-GCM (authenticated encryption).\nAvoid ECB. Ensure IV/nonce uniqueness.",
+      "characters": 1016,
+      "words": 140,
+      "text_length": 1016
+    }
+  ],
+  "processed_at": "2026-07-16T16:54:12.390195+00:00",
+  "processing_version": "1.0.0",
+  "processing_time": 0.0093
+}

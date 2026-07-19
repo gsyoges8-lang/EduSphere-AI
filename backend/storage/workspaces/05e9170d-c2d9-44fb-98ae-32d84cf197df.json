@@ -1,0 +1,77 @@
+{
+  "executive_summary": "SIVAPRASANTH THANGAVEL is a detail-oriented 3rd-year B.E. Computer Science student with strong foundations in Frontend and MERN stack development. Seeking a Frontend or Full Stack Internship, they possess skills in JavaScript, Python, SQL (CRUD), API Integration, and GitHub. Key experiences include developing an AI-assisted application for the GENAI Buildathon and an Automated Email Reminder System, demonstrating their ability to write clean, maintainable code and solve practical problems efficiently. They are actively enhancing their skills through NxtWave CCBP 4.0.",
+  "key_concepts": [
+    "Web Development (Frontend & Full Stack)",
+    "MERN Stack Development",
+    "Programming Languages (JavaScript, Python)",
+    "Database Management (SQL, CRUD)",
+    "API Integration and Authentication",
+    "Version Control (Git & GitHub)",
+    "AI-Assisted Application Development",
+    "Automated System Design"
+  ],
+  "important_definitions": [
+    {
+      "term": "Frontend",
+      "definition": "The user-facing part of a website or application that handles the visual and interactive elements."
+    },
+    {
+      "term": "MERN Stack",
+      "definition": "A JavaScript software stack for building web applications, consisting of MongoDB, Express.js, React, and Node.js."
+    },
+    {
+      "term": "CRUD",
+      "definition": "An acronym for Create, Read, Update, and Delete, representing the four basic functions of persistent storage operations."
+    },
+    {
+      "term": "API Integration",
+      "definition": "The process of connecting two or more applications via their Application Programming Interfaces (APIs) to allow them to share data and functionality."
+    },
+    {
+      "term": "DOM Manipulation",
+      "definition": "The process of changing the structure, style, or content of a document using JavaScript, by interacting with the Document Object Model."
+    },
+    {
+      "term": "Responsive UI",
+      "definition": "User Interface design that allows a website or application to adapt its layout and features seamlessly to different screen sizes and devices."
+    },
+    {
+      "term": "Exception Handling",
+      "definition": "A programming mechanism used to deal with anomalous or exceptional conditions (exceptions) that arise during the execution of a program."
+    }
+  ],
+  "learning_objectives": [
+    "Understand SIVAPRASANTH THANGAVEL's professional background and career aspirations in web development.",
+    "Identify the core technical skills possessed by SIVAPRASANTH THANGAVEL in frontend, backend, and programming.",
+    "Learn about the practical applications and technologies used in SIVAPRASANTH THANGAVEL's selected projects.",
+    "Recognize the educational qualifications and professional certifications obtained by SIVAPRASANTH THANGAVEL.",
+    "Evaluate SIVAPRASANTH THANGAVEL's proficiency in tools like Git, GitHub, Postman, and IDEs."
+  ],
+  "important_topics": [
+    "SIVAPRASANTH THANGAVEL's Professional Summary and Career Goals",
+    "Frontend Technologies: HTML, CSS, JavaScript, Responsive UI, DOM Manipulation",
+    "Programming Skills: Python, Logic Building, Exception Handling",
+    "Backend & Data Skills: SQL, CRUD, API Integration, Basic Authentication",
+    "Development Tools: Git, GitHub, Postman, VS Code, Cursor IDE",
+    "AI-Assisted Application Project (GENAI Buildathon)",
+    "Automated Email Reminder System Project",
+    "GitHub Web Projects for practical experience",
+    "NxtWave CCBP 4.0 Academy (MERN Full Stack Development)",
+    "Certifications in JavaScript, Python, SQL, HTML, CSS, Git/GitHub, and GENAI Buildathon",
+    "Education: B.E. Computer Science and Engineering (K.S. Rangasamy College of Technology)"
+  ],
+  "potential_exam_questions": [
+    "What kind of internship is SIVAPRASANTH THANGAVEL seeking, and what are their primary technical strengths?",
+    "Describe SIVAPRASANTH THANGAVEL's contribution and the technologies involved in the 'AI-Assisted Application' project.",
+    "List three specific frontend skills and three data/backend skills mentioned in SIVAPRASANTH THANGAVEL's resume.",
+    "What is the significance of the NxtWave CCBP 4.0 Academy in SIVAPRASANTH THANGAVEL's education and skill development?",
+    "Explain the functionality of the 'Automated Email Reminder System' project and the logic behind it."
+  ],
+  "revision_notes": "# SIVAPRASANTH THANGAVEL - Web Development Intern Resume Summary\n\n## Professional Summary\n-   Detail-oriented 3rd-year B.E. Computer Science student.\n-   Seeking a **Frontend / Full Stack Internship**.\n-   Strong foundations in **Frontend** and **MERN stack development**.\n-   Skilled in JavaScript, Python, SQL (CRUD), API Integration, and GitHub.\n-   Proven experience with real-world projects like an AI-assisted application (GENAI Buildathon) and an Automated Email Reminder System.\n-   Actively upskilling through NxtWave CCBP 4.0.\n\n## Technical Skills\n-   **Frontend**: HTML, CSS, JavaScript, Responsive UI, DOM Manipulation.\n-   **Programming**: Python, Logic Building, Exception Handling.\n-   **Data / Backend**: SQL, CRUD, API Integration, Basic Authentication.\n-   **Tools**: Git, GitHub, Postman, VS Code, Cursor IDE.\n\n## Selected Projects\n1.  **AI-Assisted Application (GENAI Buildathon)**: Implemented backend logic, CRUD operations, and secure authentication. Focused on clean flow, validations, and reliability.\n2.  **Automated Email Reminder System**: Logic-driven system to read Google Sheets data, calculate date differences, and trigger reminder emails using conditional checks and status updates.\n3.  **GitHub Web Projects**: Maintained multiple practice projects using HTML, CSS, JavaScript, SQL, Python, and GitHub workflow.\n\n## Certifications\n-   NxtWave CCBP 4.0 Academy – MERN Full Stack Development.\n-   OpenAI Academy × NxtWave – GENAI Buildathon Certificate.\n-   JavaScript, Python Programming, SQL, HTML, CSS & Git/GitHub Certifications.\n\n## Education\n-   B.E. Computer Science and Engineering (3rd Year) – K.S. Rangasamy College of Technology.\n-   NxtWave CCBP 4.0 Academy – MERN full stack training (international degree pathway through Woolf University, UK upon completion).",
+  "estimated_difficulty": "Easy",
+  "estimated_study_time": "15 minutes",
+  "document_id": "05e9170d-c2d9-44fb-98ae-32d84cf197df",
+  "generated_at": "2026-07-17T19:08:35Z",
+  "total_chunks_processed": 1,
+  "total_words_processed": 310
+}

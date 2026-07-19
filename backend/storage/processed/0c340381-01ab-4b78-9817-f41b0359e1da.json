@@ -1,0 +1,34 @@
+{
+  "document_id": "0c340381-01ab-4b78-9817-f41b0359e1da",
+  "filename": "Sivaprasanth_Resume.pdf",
+  "metadata": {
+    "title": "(anonymous)",
+    "author": "(anonymous)",
+    "creator": "(unspecified)",
+    "producer": "ReportLab PDF Library - (opensource)",
+    "subject": "(unspecified)",
+    "keywords": "",
+    "creation_date": "D:20260415183509+00'00'",
+    "total_pages": 2,
+    "estimated_reading_time_minutes": 1.55
+  },
+  "pages": [
+    {
+      "page": 1,
+      "text": "SIVAPRASANTH THANGAVEL\nWeb Development Intern | Frontend | JavaScript | SQL | Python\nTiruppur, Tamil Nadu | 9043341617 | sivaprasanth989@gmail.com | LinkedIn:\nhttps://www.linkedin.com/in/sivaprasanth-thangavel | GitHub: https://github.com/Sivaprasanth-989.\nPROFESSIONAL SUMMARY\nDetail-oriented and hands-on Web Development enthusiast, currently a 3rd-year B.E. Computer\nScience student with strong foundations in Frontend and MERN stack development. Skilled in\nJavaScript, Python, SQL (CRUD), API Integration, and version control using GitHub, with proven\nexperience delivering real-world projects, including an AI-assisted application from the GENAI\nBuildathon (OpenAI Academy x NxtWave). Adept at writing clean, maintainable code and solving\npractical problems efficiently. Actively upskilling through NxtWave CCBP 4.0. Seeking a Frontend /\nFull Stack Internship to contribute to innovative, production-level web applications.\nTECHNICAL SKILLS\nFrontend: HTML, CSS, JavaScript, Responsive UI, DOM Manipulation\nProgramming: Python, Logic Building, Exception Handling\nData / Backend: SQL, CRUD, API Integration, Basic Authentication\nTools: Git, GitHub, Postman, VS Code, Cursor IDE\nSELECTED PROJECTS\nAI-Assisted Application | GENAI Buildathon – OpenAI Academy x NxtWave\nImplemented backend logic, CRUD operations, and secure authentication for a real-world style\napplication.\nFocused on clean flow, validations, and reliable application behavior across core features.\nAutomated Email Reminder System\nBuilt a logic-driven system that reads Google Sheets data, calculates date differences, and triggers\nreminder emails automatically.\nUsed conditional checks and status updates to keep the workflow accurate and easy to maintain.\nGitHub Web Projects\nMaintained multiple practice projects in GitHub using HTML, CSS, JavaScript, SQL, Python, and\nGitHub workflow.\nShowcased consistent implementation across repositories.\nCERTIFICATIONS\n- NxtWave CCBP 4.0 Academy – MERN Full Stack Development\n- OpenAI Academy × NxtWave – GENAI Buildathon Certificate\n- JavaScript Certification\n- Python Programming Certification",
+      "characters": 2105,
+      "words": 268,
+      "text_length": 2105
+    },
+    {
+      "page": 2,
+      "text": "- SQL Certification\n- HTML, CSS & Git/GitHub Certifications\nEDUCATION\nB.E. Computer Science and Engineering (3rd Year) – K.S. Rangasamy College of Technology,\nTiruchengode\nNxtWave CCBP 4.0 Academy – MERN full stack training; international degree pathway through\nWoolf University (UK) upon completion.",
+      "characters": 300,
+      "words": 42,
+      "text_length": 300
+    }
+  ],
+  "processed_at": "2026-07-18T13:41:37.153536+00:00",
+  "processing_version": "1.0.0",
+  "processing_time": 0.0654
+}

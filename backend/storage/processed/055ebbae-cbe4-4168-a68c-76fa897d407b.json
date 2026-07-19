@@ -1,0 +1,27 @@
+{
+  "document_id": "055ebbae-cbe4-4168-a68c-76fa897d407b",
+  "filename": "temp_single.pdf",
+  "metadata": {
+    "title": "temp_single.pdf",
+    "author": "",
+    "creator": "",
+    "producer": "",
+    "subject": "",
+    "keywords": "",
+    "creation_date": "",
+    "total_pages": 1,
+    "estimated_reading_time_minutes": 0.07
+  },
+  "pages": [
+    {
+      "page": 1,
+      "text": "EduSphere AI is an interactive digital study companion. It parses textbook files easily. Page 1",
+      "characters": 95,
+      "words": 15,
+      "text_length": 95
+    }
+  ],
+  "processed_at": "2026-07-15T16:55:53.685088+00:00",
+  "processing_version": "1.0.0",
+  "processing_time": 0.0312
+}
